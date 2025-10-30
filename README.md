@@ -2,7 +2,6 @@
 
 API REST segura y escalable para gestionar usuarios (administrador, gerente, estilista y cliente), servicios, agendas, reservas, calificaciones, notificaciones y reportes. Incluye autenticación por JWT, sesiones con inactividad de 20 minutos, bloqueo por intentos fallidos, recuperación de contraseña con OTP, e inicio de sesión con Google (exclusivo para clientes).
 
-## Quick Start
 
 ```bash
 # 1) Clonar y entrar
@@ -60,6 +59,4 @@ src/
 - Reportes: servicios más solicitados, calificaciones por estilista, citas finalizadas/canceladas, ingreso mensual.
 - Horarios de atención del negocio y disponibilidad de estilistas con excepciones.
 
-## Licencia
 
-Uso académico.
